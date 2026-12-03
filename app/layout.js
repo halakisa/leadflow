@@ -1,4 +1,4 @@
-
+import "./globals.css";
 export const metadata = {
   title: "LeadFlow",
   description: "Customer Management and Sales Platform"
