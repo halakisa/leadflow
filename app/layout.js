@@ -1,19 +1,14 @@
 import "./globals.css";
+
 export const metadata = {
-  title: "LeadFlow",
-  description: "Customer Management and Sales Platform"
+  title: "LeadFlow | Müşteri ve Satış Yönetimi",
+  description: "Müşteri taleplerini ve satış süreçlerini tek yerden yönetin."
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body style={{
-        margin: 0,
-        padding: 0,
-        fontFamily: "Arial, sans-serif"
-      }}>
-        {children}
-      </body>
+    <html lang="tr">
+      <body>{children}</body>
     </html>
   );
 }
