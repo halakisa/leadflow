@@ -37,7 +37,7 @@ export default function LoginPage() {
   return (
     <main className="auth-shell">
       <section className="auth-card">
-        <Link className="brand" href="/login">LeadFlow<span>.</span></Link>
+        <Link className="brand" href="/">LeadFlow<span>.</span></Link>
         <p className="eyebrow">MÜŞTERİ VE SATIŞ YÖNETİMİ</p>
         <h1>Tekrar hoş geldin</h1>
         <p className="muted">Hesabına giriş yaparak kaldığın yerden devam et.</p>
