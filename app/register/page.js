@@ -54,7 +54,7 @@ export default function RegisterPage() {
   return (
     <main className="auth-shell">
       <section className="auth-card">
-        <Link className="brand" href="/login">LeadFlow<span>.</span></Link>
+        <Link className="brand" href="/">LeadFlow<span>.</span></Link>
         <p className="eyebrow">İŞİNİ DAHA KOLAY YÖNET</p>
         <h1>Hesabını oluştur</h1>
         <p className="muted">Müşteri taleplerini tek yerden takip etmeye başla.</p>
